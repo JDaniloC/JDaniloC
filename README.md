@@ -1,21 +1,16 @@
 <h1 align="center"> J. Danilo Carmo </h1>
 
-<img align = "right" width = "48%" src="./github-metrics.svg"/>
+<img alt="GitHub metrics" align="right" width="48%" src="./github-metrics.svg"/>
 
-[![GitHub Stats](https://helio-github-stats.vercel.app/api?username=JDaniloC&custom_title=GitHub+Stats&theme=dark&title_color=31ed73&text_color=caccce&icon_color=4c71f2&ring_color=31ed8c&border_color=e4e2e2&hide_border=true&locale=en&border_radius=4.5&card_width=466&hide_title=false&hide_rank=false&rank_icon=default&show_icons=false&include_all_commits=false&line_height=25&text_bold=true&disable_animations=false&number_format=short)](https://nice-readme.vercel.app/github-stats)
+<a href="https://github.com/JDaniloC?tab=repositories"><img alt="GitHub Stats" width="46%" src="https://helio-github-stats.vercel.app/api?username=JDaniloC&amp;custom_title=GitHub+Stats&amp;theme=dark&amp;title_color=31ed73&amp;text_color=caccce&amp;icon_color=4c71f2&amp;ring_color=31ed8c&amp;border_color=e4e2e2&amp;hide_border=true&amp;locale=en&amp;border_radius=4.5&amp;card_width=466&amp;hide_title=false&amp;hide_rank=false&amp;rank_icon=default&amp;show_icons=false&amp;include_all_commits=false&amp;line_height=25&amp;text_bold=true&amp;disable_animations=false&amp;number_format=short"/></a>
 
-[![Top Languages](https://helio-github-stats.vercel.app/api/top-langs?username=jdaniloc&layout=compact&stats_format=percentages&theme=dark&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Top+Languages&hide=html%2Ccss%2Cjupyter+notebook)](https://nice-readme.vercel.app/top-langs)
+<a href="https://github.com/JDaniloC?tab=repositories"><img alt="Top Languages" width="46%" src="https://helio-github-stats.vercel.app/api/top-langs?username=jdaniloc&amp;layout=compact&amp;stats_format=percentages&amp;theme=dark&amp;hide_border=false&amp;border_radius=4.5&amp;card_width=466&amp;locale=pt-br&amp;custom_title=Top+Languages&amp;hide=html%2Ccss%2Cjupyter+notebook"/></a>
+
+<br clear="both"/>
 
 **See some private repositories here:**
 
 <p align="center">
-  <a href = "https://jdaniloc.github.io/Individual-StrategyBot/">
-    <img src = "./assets/strategies.png" height = "200px"/>
-  </a>
-  <a href = "https://jdaniloc.github.io/Individual-IQDesktop/">
-    <img src = "./assets/desktop.png" height = "200px">
-  </a>
-  <a href = "https://jdaniloc.github.io/Individual-Catalogador/">
-    <img src = "./assets/cataloguer.png" height = "200px"/>
-  </a>
+  <a href="https://jdaniloc.github.io/Individual-StrategyBot/"><img alt="BearBot: Estratégias" width="30%" src="./assets/strategies.png"/></a>
+  <a href="https://jdaniloc.github.io/Catalogador/"><img alt="BearBot: Catalogador" width="30%" src="./assets/cataloguer.png"/></a>
 </p>
