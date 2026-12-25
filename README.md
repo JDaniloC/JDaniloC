@@ -70,7 +70,7 @@
       <a href="https://jdaniloc.github.io/Projeto-IF680-2022/" title="Bezier Curves"><img alt="Bezier Curves" width="72" src="./assets/icons/if680.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/BlindTuner/" title="BlindTuner"><img alt="BlindTuner" width="72" src="./assets/icons/blindtuner.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/Coopido/" title="Coopido"><img alt="Coopido" width="72" src="./assets/icons/coopido.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/Projeto-IF685-2022" title="Database modeling"><img alt="Database modeling" width="72" src="./assets/icons/gdi.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/Projeto-IF685-2022/" title="Database modeling"><img alt="Database modeling" width="72" src="./assets/icons/gdi.svg"/></a>&nbsp;&nbsp;
       <a href="https://github.com/FilipeGomesMelo/ray_tracin_with_python" title="Ray Tracing"><img alt="Ray Tracing" width="72" src="./assets/icons/raytracing.svg"/></a>
     </td>
   </tr>
@@ -79,7 +79,7 @@
     <td align="left">
       <a href="https://aventuronautas.vercel.app" title="Aventuronautas"><img alt="Aventuronautas" width="72" src="./assets/icons/aventuronautas.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/Licenciador/" title="Licenciador"><img alt="Licenciador" width="72" src="./assets/icons/licenciador.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/Projeto-IF674-2021" title="MIPS processor in Verilog"><img alt="MIPS processor in Verilog" width="72" src="./assets/icons/mips.svg"/></a>
+      <a href="https://jdaniloc.github.io/Projeto-IF674-2021/" title="MIPS processor in Verilog"><img alt="MIPS processor in Verilog" width="72" src="./assets/icons/mips.svg"/></a>
     </td>
   </tr>
   <tr>
@@ -99,9 +99,9 @@
     <th>2019</th>
     <td align="left">
       <a href="https://jdaniloc.github.io/Projeto-IF669-2019.2/" title="RPG Companion"><img alt="RPG Companion" width="72" src="./assets/icons/if669.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/GAME-Ferias-2019.2" title="Pacman in Java"><img alt="Pacman in Java" width="72" src="./assets/icons/labirinto.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/Projeto-IF968-2019.1" title="Todo.txt in Python"><img alt="Todo.txt in Python" width="72" src="./assets/icons/todopy.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/Projeto-IF678-2019.2" title="File transfer over sockets"><img alt="File transfer over sockets" width="72" src="./assets/icons/transferencia.svg"/></a>
+      <a href="https://jdaniloc.github.io/GAME-Ferias-2019.2/" title="Pacman in Java"><img alt="Pacman in Java" width="72" src="./assets/icons/labirinto.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/Projeto-IF968-2019.1/" title="Todo.txt in Python"><img alt="Todo.txt in Python" width="72" src="./assets/icons/todopy.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/Projeto-IF678-2019.2/" title="File transfer over sockets"><img alt="File transfer over sockets" width="72" src="./assets/icons/transferencia.svg"/></a>
       <br/><img alt="" width="770" height="1" src="./assets/spacer.svg"/>
     </td>
   </tr>
