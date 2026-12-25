@@ -46,22 +46,22 @@
   <tr>
     <th>2025</th>
     <td align="left">
-      <a href="https://github.com/JDaniloC/Projeto-IF691-2025" title="AI: process conformance with LLMs"><img alt="AI: process conformance with LLMs" width="72" src="./assets/icons/ai.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/AM-1" title="AI: tabular model benchmark"><img alt="AI: tabular model benchmark" width="72" src="./assets/icons/ai.svg"/></a>
+      <a href="https://jdaniloc.github.io/Projeto-IF691-2025/" title="AI: process conformance with LLMs"><img alt="AI: process conformance with LLMs" width="72" src="./assets/icons/ai.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/AM-1/" title="AI: tabular model benchmark"><img alt="AI: tabular model benchmark" width="72" src="./assets/icons/ai.svg"/></a>
     </td>
   </tr>
   <tr>
     <th>2024</th>
     <td align="left">
-      <a href="https://github.com/JDaniloC/Artificial-Intelligence-Scripts" title="AI: notebooks"><img alt="AI: notebooks" width="72" src="./assets/icons/ai.svg"/></a>
+      <a href="https://jdaniloc.github.io/Artificial-Intelligence-Scripts/" title="AI: notebooks"><img alt="AI: notebooks" width="72" src="./assets/icons/ai.svg"/></a>
     </td>
   </tr>
   <tr>
     <th>2023</th>
     <td align="left">
       <a href="https://reco-ai.vercel.app" title="Reco"><img alt="Reco" width="72" src="./assets/icons/reco.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/LinkUp" title="LinkUp"><img alt="LinkUp" width="72" src="./assets/icons/linkup.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/reco-bi" title="Reco BI"><img alt="Reco BI" width="72" src="./assets/icons/recobi.svg"/></a>
+      <a href="https://jdaniloc.github.io/LinkUp/" title="LinkUp"><img alt="LinkUp" width="72" src="./assets/icons/linkup.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/reco-bi/" title="Reco BI"><img alt="Reco BI" width="72" src="./assets/icons/recobi.svg"/></a>
     </td>
   </tr>
   <tr>
@@ -69,7 +69,7 @@
     <td align="left">
       <a href="https://jdaniloc.github.io/Projeto-IF680-2022/" title="Bezier Curves"><img alt="Bezier Curves" width="72" src="./assets/icons/if680.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/BlindTuner/" title="BlindTuner"><img alt="BlindTuner" width="72" src="./assets/icons/blindtuner.svg"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/Coopido" title="Coopido"><img alt="Coopido" width="72" src="./assets/icons/coopido.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/Coopido/" title="Coopido"><img alt="Coopido" width="72" src="./assets/icons/coopido.svg"/></a>&nbsp;&nbsp;
       <a href="https://github.com/JDaniloC/Projeto-IF685-2022" title="Database modeling"><img alt="Database modeling" width="72" src="./assets/icons/gdi.svg"/></a>&nbsp;&nbsp;
       <a href="https://github.com/FilipeGomesMelo/ray_tracin_with_python" title="Ray Tracing"><img alt="Ray Tracing" width="72" src="./assets/icons/raytracing.svg"/></a>
     </td>
@@ -88,7 +88,7 @@
       <a href="https://biblecomment.com.br" title="Biblecomment"><img alt="Biblecomment" width="72" src="./assets/icons/biblecomment.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/Individual-IQDesktop/" title="IQ Desktop"><img alt="IQ Desktop" width="72" src="./assets/desktop.png"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/Copytrader/" title="Copytrader"><img alt="Copytrader" width="72" src="./assets/copytrader.png"/></a>&nbsp;&nbsp;
-      <a href="https://github.com/JDaniloC/IQBot" title="IQBot"><img alt="IQBot" width="72" src="./assets/icons/iqbot.svg"/></a>&nbsp;&nbsp;
+      <a href="https://jdaniloc.github.io/IQBot/" title="IQBot"><img alt="IQBot" width="72" src="./assets/icons/iqbot.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/Telebot/" title="Telebot"><img alt="Telebot" width="72" src="./assets/telebot.png"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/BetBot/" title="BetBot"><img alt="BetBot" width="72" src="./assets/icons/betbot.svg"/></a>&nbsp;&nbsp;
       <a href="https://jdaniloc.github.io/Projeto-IF668-2020.1/" title="Portfolio"><img alt="Portfolio" width="72" src="./assets/icons/if668.svg"/></a>&nbsp;&nbsp;
